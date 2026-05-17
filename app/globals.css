@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #374151;
+  --brand: #7c3aed;
+  --brand-dark: #6d28d9;
+  --section-purple: #482c7d;
+  --section-purple-dark: #3a2266;
+  --section-purple-light: #6b4a9e;
+  --card-title: #333333;
+  --card-body: #555555;
+  --surface-muted: #f9fafb;
+  --surface-section: #ececec;
+  --footer: #1c1c1c;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-section-purple: var(--section-purple);
+  --color-card-title: var(--card-title);
+  --color-card-body: var(--card-body);
+  --color-surface-muted: var(--surface-muted);
+  --color-footer: var(--footer);
+  --font-sans: var(--font-vazirmatn);
+  --shadow-form: 0 8px 40px rgb(0 0 0 / 0.06);
+  --shadow-card: 0 6px 24px rgb(0 0 0 / 0.06);
+  --shadow-nav: 0 2px 8px rgb(0 0 0 / 0.1);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-vazirmatn), system-ui, sans-serif;
+}
+
+.services-swiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.services-swiper .swiper-slide {
+  display: flex;
+  height: 300px;
+  box-sizing: border-box;
+}
+
+@media (min-width: 1024px) {
+  .services-swiper .swiper-slide {
+    height: 304px;
+  }
+}
+
+.services-swiper .swiper-slide > article {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.services-swiper {
+  max-width: 100%;
+  overflow: visible;
+}
+
+.services-swiper .obstacles-swiper {
+  overflow: hidden;
+  direction: rtl;
+  max-width: 100%;
+}
+
+.services-swiper .swiper-button-next,
+.services-swiper .swiper-button-prev {
+  display: none;
+}
+
+.services-section-gradient {
+  background: linear-gradient(
+    180deg,
+    #3a2266 0%,
+    #482c7d 45%,
+    #543581 100%
+  );
+}
